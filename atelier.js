@@ -212,9 +212,10 @@ function story(){
     node.style.transform='translateY(calc(-50% + '+((i<chapter?-1:1)*(1-amount)*34)+'px))';
   });
   stage.classList.toggle('first',chapter===0);
+  stage.classList.toggle('construct',chapter===1);
   $('.meter').style.transform='scaleX('+progress+')';
   $('.advance span').textContent=captions[chapter];
-  $('.advance').setAttribute('aria-label','Go to '+captions[chapter]);
+  $('.advance').setAttribute('aria-label',chapter===0?'Explore construction':'Go to '+captions[chapter]);
   $('.shade').style.opacity=range(.36,.54);
   $('.ground').style.opacity=1-range(.04,.25);
   const selected=scrollY>travel+.4*height?3:[0,1,1,2][chapter];
@@ -225,18 +226,19 @@ function story(){
 function lens(s){
   const mobile=compact.matches;
   const heroH=mobile?Math.min(height*.516,width*.96):Math.min(height*.735,width*.513);
-  const widthLimit=mobile?width*.95:width*.6;
-  const exploded=Math.min(widthLimit/905,height*(mobile ? .48:.73)/870);
+  const widthLimit=mobile?width*.795:width*.568;
+  const exploded=Math.min(widthLimit/905,height*(mobile ? .46:.704)/870);
   const cameras=[
     [280,350,mobile ? .48:.56,mobile ? .371:.486,heroH/700],
-    [280,340,mobile ? .477:.335,mobile ? .364:.505,exploded],
+    [280,340,mobile ? .431:.33,mobile ? .364:.502,exploded],
+    [280,350,mobile ? .48:.5,mobile ? .37:.505,heroH/700],
     [347,170,mobile ? .495:.62,mobile ? .362:.5,mobile?width/320:Math.max(height/425,width/480)],
     [...s.thread,mobile ? .48:.622,mobile ? .371:.488,mobile?width/141:Math.max(height/210,width/208)]
   ];
-  const focus=[range(.035,.226),range(.319,.57),range(.64,.862)];
+  const focus=[range(.035,.226),range(.341,.464),range(.452,.574),range(.65,.863)];
   let view=cameras[0];
   for(let i=1;i<cameras.length;i++){
-    const f=reduced.matches?Number(chapter>=i):focus[i-1];
+    const f=reduced.matches?Number([0,1,3,4][chapter]>=i):focus[i-1];
     view=view.map((v,j)=>mix(v,cameras[i][j],f));
   }
   return view;
@@ -283,7 +285,7 @@ function garment(i,phase,t,intro){
   const zoom=scale*(1-.36*pass)*(1-.17*(1-intro));
   ctx.scale(zoom,zoom);
   ctx.translate(-fx,-fy);
-  const open=still?Number(chapter===1):range(.056,.226)*(1-range(.32,.456));
+  const open=still?Number(chapter===1):range(.056,.226)*(1-range(.331,.456));
   const sweep=still?0:Math.sin(Math.PI*distance)*.36*(1-range(.32,.44));
   const entrance=still?0:(1-intro)*.96;
   renderCut(ctx,s,Math.max(open,sweep,entrance));
