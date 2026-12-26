@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#060d15">
+<title>Vellaro — The Evening Collection</title>
+<meta name="description" content="Explore four made-to-measure suits in motion. Take the cut apart, study the lapels and stitch your initials at Vellaro, a fictional Italian tailoring house.">
+<meta property="og:image" content="https://djordje3002.github.io/VellaroAtelier/nocturne-look.webp">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="preload" as="image" href="nocturne.webp">
+<link rel="preload" as="image" href="stage-look.webp">
+<link rel="preload" as="font" href="manrope.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="atelier.css">
+<script defer src="cut.js"></script>
+<script defer src="atelier.js"></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="ar" viewBox="0 0 32 22"><path d="M1 11h29M20 1l10 10-10 10"/></symbol>
+  <symbol id="diag" viewBox="0 0 20 20"><path d="M3 17 17 3M3 3h14v14"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></symbol>
+  <symbol id="diamond" viewBox="0 0 30 30"><path d="M15 1 24 15 15 29 6 15Z M15 9l4 6-4 6-4-6Z"/></symbol>
+</svg>
+<header>
+  <a class="brand" href="#collection"><img src="mark.svg" alt="">Vellaro</a>
+  <nav aria-label="Chapters">
+    <a href="#collection">Collection</a>
+    <a href="#craft">The craft</a>
+    <a href="#signature">Monogram</a>
+    <a href="#lookbook">Lookbook</a>
+  </nav>
+  <button class="book line" data-book>Book a fitting <svg><use href="#diag"/></svg></button>
+  <button id="navtoggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+<main>
+  <section id="collection" aria-label="The evening collection">
+    <div class="stage">
+      <div class="land"></div><div class="haze"></div><div class="air" aria-hidden="true"></div>
+      <div class="ground"></div>
+      <canvas id="scene" role="img" aria-label="Nocturne pinstripe suit"></canvas>
+      <div class="shade"></div>
+      <div class="titles">
+        <div class="story intro">
+          <div class="eyebrow"><b></b>The evening collection</div>
+          <h1 id="name">Nocturne</h1>
+          <p class="subtitle"></p>
+          <button class="detail textlink">Suit details <svg><use href="#diag"/></svg></button>
+        </div>
+        <div class="story cut">
+          <div class="eyebrow"><b></b>01 &nbsp; / &nbsp; Construction</div>
+          <h2>Beneath <br>the <em>silhouette.</em></h2>
+          <p></p>
+          <a class="textlink" href="#lapel">Inspect the lapel <svg><use href="#ar"/></svg></a>
+        </div>
+        <div class="story collar">
+          <div class="eyebrow"><b></b>02 &nbsp; / &nbsp; The lapel</div>
+          <h2></h2>
+          <p></p>
+          <a class="textlink" href="#signature">Make it yours <svg><use href="#ar"/></svg></a>
+        </div>
+        <div class="story personal">
+          <div class="eyebrow"><b></b>03 &nbsp; / &nbsp; Personalisation</div>
+          <h2>Your <em>signature.</em></h2>
+          <p>Choose the thread and add up to three initials.</p>
+          <div class="thread">
+            <input id="initials" aria-label="Monogram initials" placeholder="ABC" maxlength="3" autocomplete="off" spellcheck="false" value="VA">
+            <div class="spools" role="group" aria-label="Monogram thread"></div>
+          </div>
+          <a class="textlink" href="#lookbook">View lookbook <svg><use href="#ar"/></svg></a>
+        </div>
+      </div>
+      <div class="swatches" role="group" aria-label="Choose a suit"></div>
+      <div class="toolbar">
+        <div class="switcher">
+          <button class="circle back" aria-label="Previous suit"><svg><use href="#ar"/></svg></button>
+          <button class="circle next" aria-label="Next suit"><svg><use href="#ar"/></svg></button>
+          <span id="num">01</span><i></i><span>04</span>
+        </div>
+        <button class="advance"><span>Scroll to explore</span><i></i></button>
+        <button class="worn"><span>On model</span><img src="nocturne-look.webp" alt=""><svg><use href="#diag"/></svg></button>
+      </div>
+      <div class="meter"></div>
+      <span id="update" class="sr" aria-live="polite"></span>
+    </div>
+    <div class="stop" id="craft"></div>
+    <div class="stop" id="lapel"></div>
+    <div class="stop" id="signature"></div>
+  </section>
+  <section id="lookbook">
+    <div class="eyebrow"><b></b>Vellaro atelier &nbsp; / &nbsp; 01</div>
+    <h2>The <em>lookbook.</em></h2>
+    <div class="gallery"></div>
+  </section>
+  <section id="appointment">
+    <img src="mark.svg" alt="">
+    <div class="eyebrow">Private appointments</div>
+    <h2>Made to <em>measure.</em></h2>
+    <button data-book class="line">Book a fitting <svg><use href="#diag"/></svg></button>
+  </section>
+</main>
+<footer><a href="#collection" class="brand">Vellaro</a><span>Concept by <a href="https://github.com/Djordje3002">Djordje3002</a></span><a href="#collection" class="top">Back to top <svg><use href="#ar"/></svg></a></footer>
+<dialog aria-labelledby="panel-title">
+  <button class="circle close" aria-label="Close"><svg><use href="#plus"/></svg></button>
+  <div class="inside"></div>
+</dialog>
+<noscript>Enable JavaScript to view the interactive collection.</noscript>
+</body>
+</html>
