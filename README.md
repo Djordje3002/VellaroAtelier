@@ -1,10 +1,18 @@
-<div align="center">
-  <img src="mark.svg" width="64" alt="Vellaro monogram">
-  <h1>V E L L A R O</h1>
-  <p><em>The Evening Collection</em></p>
-  <p><a href="https://djordje3002.github.io/VellaroAtelier/"><strong>Enter the atelier ↗</strong></a> &nbsp; · &nbsp; <a href="https://djordje3002.github.io/VellaroAtelier/#craft">See the construction</a> &nbsp; · &nbsp; <a href="https://djordje3002.github.io/VellaroAtelier/#lookbook">Lookbook</a></p>
-  <a href="https://djordje3002.github.io/VellaroAtelier/"><img src="nocturne-look.webp" width="24%" alt="Nocturne beside the lake"> <img src="luce-look.webp" width="24%" alt="Luce in amber light"> <img src="selva-look.webp" width="24%" alt="Selva on a mountain terrace"> <img src="rosso-look.webp" width="24%" alt="Rosso at sunset"></a>
-</div>
+<p align="center"><img src="mark.svg" width="64" alt="Vellaro monogram"></p>
+
+<h1 align="center">Vellaro Atelier</h1>
+
+<p align="center">Choose an evening jacket, scroll to separate its panels and finish the look with a monogram.</p>
+
+<p align="center"><a href="https://djordje3002.github.io/VellaroAtelier/"><strong>Enter the atelier ↗</strong></a> &nbsp; · &nbsp; Canvas 2D · JavaScript · Scroll animation</p>
+
+<a href="https://djordje3002.github.io/VellaroAtelier/"><img src="nocturne-look.webp" width="24%" alt="Nocturne beside the lake"> <img src="luce-look.webp" width="24%" alt="Luce in amber light"> <img src="selva-look.webp" width="24%" alt="Selva on a mountain terrace"> <img src="rosso-look.webp" width="24%" alt="Rosso at sunset"></a>
+
+<a href="https://djordje3002.github.io/VellaroAtelier/#craft">See the construction</a> &nbsp; · &nbsp; <a href="https://djordje3002.github.io/VellaroAtelier/#lookbook">Lookbook</a>
+
+## Follow a seam
+
+Pause halfway through the construction sequence. Each jacket separates into seven pieces. The two edges of a seam follow the same path in opposite directions, so the panels meet cleanly when you reverse the scroll.
 
 Vellaro is an interactive tailoring portfolio for a fictional Italian menswear house. A jacket hangs over a moonlit lake. Scroll down and the sleeves drift away, the jacket fronts separate and the shirt rises between the lapels. Keep scrolling to see the cloth up close and add a personal monogram.
 
@@ -66,3 +74,5 @@ GitHub Pages serves the root of `main`. All runtime assets use relative URLs. Up
 ### Credits
 
 Designed for [Djordje3002](https://github.com/Djordje3002). The garments, editorial models and environment are AI-generated concept imagery. Manrope is self-hosted under the [SIL Open Font License](Manrope-LICENSE.txt).
+
+[Enter the atelier ↗](https://djordje3002.github.io/VellaroAtelier/) · [More interactive projects](https://github.com/Djordje3002#03--creative-development--3d)
